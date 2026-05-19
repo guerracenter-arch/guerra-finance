@@ -110,7 +110,7 @@ export default function ClientProfilePage() {
                     +{formatCurrency(tx.amount)}
                   </p>
                 </div>
-              ))}
+              )}
             </div>
           )}
         </Card>
